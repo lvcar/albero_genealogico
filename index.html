@@ -1041,7 +1041,7 @@
   /* =================== 5. TEMPLATE =================== */
   /* Desktop: barra e targhetta fisse sopra l'area dell'albero, che si sposta e si ingrandisce.
      Telefono: colonna barra / albero / targhetta, senza pulsanti zoom. */
-  .t-viewport{position:absolute;inset:0;z-index:1;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}
+  .t-viewport{position:absolute;inset:0;z-index:1;overflow:hidden;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}
   .t-viewport.is-dragging{cursor:grabbing}
   .t-canvas{position:absolute;top:0;left:0;transform-origin:0 0;padding:118px 140px 90px}
   .t-canvas.is-animating{transition:transform .3s var(--ease-pan)}
